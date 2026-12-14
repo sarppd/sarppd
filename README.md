@@ -6,7 +6,7 @@
 
 Karabük University · Türkiye
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarp-dindaro%C4%9Flu-70a835430/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarpdindaroglu/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sarppd)
 [![ArKheLab](https://img.shields.io/badge/ArKheLab-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArKheLab)
 
@@ -165,7 +165,7 @@ Bachelor's Degree in Software Engineering
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/sarp-dindaro%C4%9Flu-70a835430/)
+- [LinkedIn](https://www.linkedin.com/in/sarpdindaroglu/)
 - [GitHub](https://github.com/sarppd)
 - [ArKheLab](https://github.com/ArKheLab)
 
